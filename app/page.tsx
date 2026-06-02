@@ -158,7 +158,7 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-red-950 py-10 text-center">
+      <footer className="bg-black-950 py-10 text-center">
         <h2 className="text-3xl font-bold text-white">
           FASHION.
         </h2>
